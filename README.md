@@ -3,6 +3,14 @@
 ## Test case Integration
 https://docs.google.com/spreadsheets/d/1rkZiB1QVCseBQXQYwAbyUsDT9uaiK2LXC-sbLnOpt0E/edit?gid=0#gid=0
 
+## Run Project
+- buka terminal cmd,
+- lalu masuk ke folder projek,
+- jalankan npx cypress open,
+- pilih e2e testing,
+- pilih browser,
+- klik file test yang mau dijalankan.
+
 ## Screenshot
 
 ### Cypress Welcome
